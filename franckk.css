@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: white;
+    line-height: 1.8;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    background: #d71920;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 45px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav .active {
+    border-bottom: 2px solid white;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+}
+
+.hero img {
+    width: 100%;
+    height: clamp(280px, 48vw, 650px);
+    object-fit: cover;
+    display: block;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 7vw, 90px);
+    text-shadow: 2px 3px 15px black;
+    text-align: center;
+    width: 100%;
+}
