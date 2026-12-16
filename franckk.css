@@ -87,52 +87,248 @@ h2 {
     margin-bottom: 25px;
 }
 
-.intro {
+.intro{
     max-width: 850px;
-    margin: auto;
-    padding: 65px 25px 20px;
-    text-align: center;
-    font-size: 20px;
-}
-
-.story{
-    max-width:1150px;
     margin:auto;
-    padding:70px 25;
-    text-align:center;
+    padding:60px 25px 20px;
+    
 }
 
-.portrait{
-    width:380px;
-    max-width:100%;
-    max-height:500px;
-    object-fit:contain;
+.story {
+    max-width: 1150px;
+    margin: auto;
+    padding: 70px 25px;
+    text-align: center;
 }
 
-.story>h3{
-    font-family:Georgia, serif;
-    font-size:25px;
-    margin:15px 0 50px;
+.portrait {
+    width: 380px;
+    max-width: 100%;
+    max-height: 500px;
+    object-fit: contain;
 }
 
-.story-row{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    align-items:center;
-    gap:45px;
+.story>h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 15px 0 50px;
+}
+
+.story-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
     text-align: left;
 }
 
-.story-row img{
-    width:100%;
+.story-row img {
+    width: 100%;
     object-fit: contain;
 }
-.story-row p{
-    font-size:19px;
+
+.story-row p {
+    font-size: 19px;
     margin-bottom: 15px;
 }
-.statement{
-    background:#eae2d4;
-    text-align:center;
+
+.statement {
+    background: #eae2d4;
+    text-align: center;
     padding: 90px 25px;
+}
+
+.statement h2 {
+    font-size: 48px;
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+.statement p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 21px;
+}
+
+.content {
+    max-width: 1150px;
+    margin: 70px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.content img {
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+}
+
+.content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.content h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.reverse img {
+    order: 2;
+}
+
+.gallery {
+    background: #f5f0e8;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.gallery-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+#galleryImage {
+    width: calc(100% - 140px);
+    height: 550px;
+    object-fit: contain;
+}
+
+.arrow {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #d71920;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.arrow:hover {
+    background: #a51016;
+}
+
+#caption {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+#dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border: none;
+    border-radius: 50%;
+    background: #bbb;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: #d71920;
+}
+
+footer {
+    background: white;
+    color: #333;
+    text-align: center;
+    padding: 70px 7%;
+}
+
+.footer-woman {
+    display: block;
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 30px;
+}
+
+footer h2 {
+    color: #333;
+    font-size: 42px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    border-top: 1px solid #ddd;
+    margin-top: 40px;
+    padding-top: 40px;
+}
+
+.footer-content h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.footer-content a {
+    display: block;
+}
+
+.footer-content a:hover {
+    color: #d71920;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    h2,
+    .statement h2 {
+        font-size: 30px;
+    }
+
+    .story-row,
+    .content,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .reverse img {
+        order: 0;
+    }
+
+    .content img {
+        height: auto;
+        max-height: 450px;
+    }
+
+    #galleryImage {
+        height: 300px;
+        width: calc(100% - 100px);
+    }
+
+    .gallery-slider {
+        gap: 5px;
+    }
+
+    .footer-woman {
+        width: 150px;
+    }
 }
